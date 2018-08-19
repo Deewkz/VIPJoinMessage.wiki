@@ -1,3 +1,5 @@
+# **PERMISSION: vjm.joinsound**
+
 **# VIP JOIN MESSAGE - SOUND LIST:**
 
 * **ANVIL_USE**

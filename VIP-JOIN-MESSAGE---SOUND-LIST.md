@@ -1,4 +1,4 @@
-### ## # **PERMISSION: vjm.joinsound**
+### **PERMISSION: vjm.joinsound**
 
 # **# VIP JOIN MESSAGE - SOUND LIST:**
 

@@ -17,4 +17,6 @@
 * **CLICK**
 * **GHAST_SCREAM**
 * **GHAST_CHARGE**
+* **ORB_PICKUP**
+* **LEVEL_UP**
 * **GHAST_DEATH**

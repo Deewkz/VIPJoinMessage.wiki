@@ -1,77 +1,97 @@
---------------------------
-# **VIP JOIN MESSAGE**
---------------------------
-![](https://proxy.spigotmc.org/63e2aafdbc335e868c766beed51c4b98f9ffa4bc?url=https%3A%2F%2Fi.gyazo.com%2Fde5b9ef55364404535e905fc4af6c45a.png)
+▶▶ VIP JOIN MESSAGE ◀◀
 
-▶▶ **VIP JOIN MESSAGE** ◀◀
-Spigot Download: https://www.spigotmc.org/resources/vip-join-leave-message.40080/
+VIP/Staff Join announce.
 
 
-![](https://proxy.spigotmc.org/e413b8214da20d1d1418beab5dc0d664aae5ded5?url=https%3A%2F%2Fi.gyazo.com%2Fbc70123a621033a8b48928de106293c2.png)
 
-***Join/Leave message configurable per ranks.**
-***You can disable/enable Join/Leave message per ranks.**
 
-YOU CAN DOWNLOAD NEW UPDATE NOW!! + Op ByPass + Fixed Bugs
 
-**COMMANDS HELP**:
+ENGLISH
 
-![](https://proxy.spigotmc.org/0259cb99e387b72094dd73fc6a8a5da38f4216b4?url=https%3A%2F%2Fi.gyazo.com%2F4b6ee77615704a088badad514db9381a.png)
+[MEDIA=youtube]9opWTAClZqk[/MEDIA]
+
+*Join/Leave message configurable per ranks.
+*You can disable/enable Join/Leave message per ranks.
+* NEW SOUNDS on Join!! You can enable or disable.
+
+YOU CAN DOWNLOAD NEW UPDATE NOW!! + Op ByPass + Fixed Bugs +
+INCREASED THE RANKS LIMIT TO 30
+
+COMMANDS HELP:
+
+
 
 -----------------------------------------------------------------
 
-# **PERMISSIONS**
 
-+ NEW: OP PLAYERS BYPASS
+SOUND ON JOIN PERMISSION
+- VJM.JoinSound.sound_name
 
--------------------------------------
+Sound list:
+https://github.com/Deewkz/VIPJoinMessage/wiki/VIP-JOIN-MESSAGE---SOUND-LIST
 
 DEFAULT JOIN/LEAVE MESSAGE PERMISSION
-**- VJM.default**
+- VJM.default
 
 RANKS JOIN MESSAGE PERMISSION
-**- VJM.JoinRank.(Number)**
+- VJM.JoinRank.Number
 
 RANKS LEAVE MESSAGE PERMISSION
-**- VJM.LeaveRank.(Number)**
+- VJM.LeaveRank.Number
+
+[SPOILER="EXAMPLES"]Examples:
+* Default Rank:
+Permission:
+- VJM.Default
+
+* Vip Rank:
+Permission:
+- VJM.JoinRank.1
+- VJM.LeaveRank.1[/SPOILER]
+
+ADMIN PERMISSION
+- VJM.AdminCMDS
 
 CONFIG.YML SCREENSHOT
+[SPOILER="CONFIG.YML"]
 
-**CONFIG**.YML
-
-![](https://i.gyazo.com/4b536c71ef42264b9ba56c73a5f4f793.png)
+[/SPOILER]
 
 PERMISSIONS EXAMPLE:
 
-**CONFIG PERMISSIONS EXAMPLE**
+[SPOILER="CONFIG PERMISSIONS EXAMPLE"]Example in GroupManager:
 
-![](https://proxy.spigotmc.org/b532aa01e7e607f2445ffbcdd56a0854b85a0212?url=https%3A%2F%2Fi.gyazo.com%2F2c667fa5aaf6c190a46306a404573607.png)
 
-**▶▶ RECORDS◀◀**
+
+[/SPOILER]
+
+▶▶ RECORDS◀◀
 
 100 downloads ✓
 200 downloads ✓
 300 downloads ✓
 400 downloads ✓
 +500 downloads ✓
-+1000 downloads ✗
++1.000 downloads ✓
++5.000 downloads ✗
++10.000 downloads ✗
++100.000 downloads ✗
 
 ▶▶ SERVERS ARE USING VIPJOINMESSAGE◀◀
-You can post a review with you server IP if you want to be added on the list!​
+You can post a review with you server IP if you want to be added on the list!
 
 -
 -
 -
 
-▶▶ HOW TO INSTALL ◀◀​
+▶▶ HOW TO INSTALL ◀◀
 
 1. Put the plugin in plugins folder server\plugins.
 2. Start your minecraft server.
-3. Config plugin & Have fun!!​
+3. Config plugin & Have fun!!
 
 ▶▶ CONTACT ◀◀
 
 if you need help, contact with me on MD or Gmail!
 
-- Gmail: manueldeew@gmail.com​
-
+- Gmail: manueldeew@gmail.com
